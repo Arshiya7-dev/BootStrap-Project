@@ -8,8 +8,13 @@ Built using **HTML5, CSS3, and Bootstrap 5**, with a focus on responsive design,
 
 ## 📸 Preview
 
-Add a screenshot of the project here.
-
+<p align="center">
+  <img src="S/S1.png" width="100%" style="margin:20px 0;" />
+  <br/>
+  <img src="S/S2.png" width="100%" style="margin:20px 0;" />
+   <br/>
+  <img src="S/S3.png" width="100%" style="margin:20px 0;" />
+</p>
 ---
 
 ## 🛠️ Technologies Used
